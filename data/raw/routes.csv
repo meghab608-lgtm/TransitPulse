@@ -1,0 +1,7 @@
+route_id,route_name,start_stop,end_stop,route_type,data_source
+TP-001,Central City Connector,Majestic,Indiranagar,City,Sample
+TP-002,North Bengaluru Connector,Majestic,Yelahanka,City,Sample
+TP-003,South Bengaluru Connector,Majestic,Jayanagar,City,Sample
+TP-004,East Bengaluru Connector,Indiranagar,Whitefield,City,Sample
+TP-005,Tech Park Connector,Silk Board,Electronic City,City,Sample
+TP-006,Airport Area Connector,Yelahanka,Hebbal,City,Sample

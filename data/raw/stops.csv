@@ -1,0 +1,22 @@
+route_id,stop_id,stop_name,stop_sequence
+TP-001,S001,Majestic,1
+TP-001,S002,Vidhana Soudha,2
+TP-001,S003,MG Road,3
+TP-001,S004,Trinity,4
+TP-001,S005,Indiranagar,5
+TP-002,S001,Majestic,1
+TP-002,S006,Mekhri Circle,2
+TP-002,S007,Hebbal,3
+TP-002,S008,Yelahanka,4
+TP-003,S001,Majestic,1
+TP-003,S009,Lalbagh,2
+TP-003,S010,Jayanagar,3
+TP-004,S005,Indiranagar,1
+TP-004,S011,KR Puram,2
+TP-004,S012,Whitefield,3
+TP-005,S013,Silk Board,1
+TP-005,S014,Hosur Road,2
+TP-005,S015,Electronic City,3
+TP-006,S008,Yelahanka,1
+TP-006,S007,Hebbal,2
+TP-006,S016,Bellary Road,3

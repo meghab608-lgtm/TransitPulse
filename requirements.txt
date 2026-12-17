@@ -1,0 +1,14 @@
+﻿fastapi
+uvicorn[standard]
+streamlit
+pandas
+numpy
+scikit-learn
+plotly
+requests
+python-dotenv
+pytest
+httpx
+folium
+streamlit-folium
+joblib
